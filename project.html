@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>פרויקט | שירה פולק – מעצבת פנים</title>
+  <meta name="description" content="פרויקט עיצוב פנים של שירה פולק, מעצבת פנים.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/frank-ruhl-libre-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/assistant-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/site-data.js"></script>
+</head>
+<body>
+  <script src="js/layout.js" data-part="header"></script>
+
+  <main id="main" data-project>
+    <section class="page-hero" data-project-hero>
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="פירורי לחם"><a href="index.html">דף הבית</a><span aria-hidden="true">/</span><a href="projects.html">פרויקטים</a></nav>
+        <h1 data-project-title></h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container project-info">
+        <dl class="project-meta reveal" data-project-meta></dl>
+        <div class="project-text reveal" data-project-text></div>
+      </div>
+    </section>
+
+    <section class="section section--flush-top">
+      <div class="container">
+        <div class="gallery" data-project-gallery></div>
+      </div>
+    </section>
+
+    <div class="container">
+      <nav class="project-nav" data-project-nav aria-label="ניווט בין פרויקטים"></nav>
+    </div>
+
+    <section class="cta-band" style="background-image: url('images/hero.jpg')">
+      <div class="container">
+        <h2>אהבתם? בואו נדבר על הבית שלכם</h2>
+        <div class="hero__actions">
+          <a href="contact.html" class="btn btn--light">לתיאום שיחה</a>
+          <a href="projects.html" class="btn btn--ghost-light">לכל הפרויקטים</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/layout.js" data-part="footer"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

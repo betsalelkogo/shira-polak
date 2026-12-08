@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>יצירת קשר | שירה פולק – מעצבת פנים</title>
+  <meta name="description" content="יצירת קשר עם שירה פולק, מעצבת פנים – לתיאום פגישת היכרות ולשיחה על הפרויקט שלכם.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/frank-ruhl-libre-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/assistant-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/site-data.js"></script>
+</head>
+<body>
+  <script src="js/layout.js" data-part="header"></script>
+
+  <main id="main">
+    <section class="page-hero" style="background-image: url('images/projects/young-apartment/cover.jpg')">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="פירורי לחם"><a href="index.html">דף הבית</a><span aria-hidden="true">/</span><span>יצירת קשר</span></nav>
+        <h1>עיצוב מתחיל בשיחה</h1>
+        <p>אשמח לשמוע על הפרויקט שלכם ולתאם פגישת היכרות.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact">
+        <div class="reveal">
+          <span class="eyebrow">דברו איתי</span>
+          <h2 class="section-title">בואו נכיר</h2>
+          <p class="section-lead">השאירו פרטים ואחזור אליכם בהקדם, או פנו אליי ישירות בטלפון, במייל או בוואטסאפ.</p>
+          <ul class="contact__list" data-contact></ul>
+        </div>
+        <form class="form reveal" data-contact-form novalidate>
+          <div class="form__field">
+            <label for="c-name">שם מלא</label>
+            <input id="c-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="form__field">
+            <label for="c-phone">טלפון</label>
+            <input id="c-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+          </div>
+          <div class="form__field">
+            <label for="c-email">אימייל</label>
+            <input id="c-email" name="email" type="email" autocomplete="email">
+          </div>
+          <div class="form__field">
+            <label for="c-city">עיר</label>
+            <input id="c-city" name="city" type="text" autocomplete="address-level2">
+          </div>
+          <div class="form__field form__field--full">
+            <label for="c-project">סוג הפרויקט</label>
+            <select id="c-project" name="project">
+              <option value="">בחרו</option>
+              <option>בית פרטי</option>
+              <option>וילה</option>
+              <option>דירה / פנטהאוז</option>
+              <option>דירת קבלן</option>
+              <option>שיפוץ</option>
+              <option>אחר</option>
+            </select>
+          </div>
+          <div class="form__field form__field--full">
+            <label for="c-message">ספרו לי קצת על הפרויקט</label>
+            <textarea id="c-message" name="message" rows="4"></textarea>
+          </div>
+          <div class="form__actions">
+            <button type="submit" class="btn">שליחה</button>
+            <span class="form__status" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/layout.js" data-part="footer"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
